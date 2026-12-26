@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "modules": [
+    {
+      "id": "make-noise-multiwave",
+      "manufacturer": "Make Noise",
+      "name": "MultiWAVE"
+    },
+    {
+      "id": "make-noise-polimaths",
+      "manufacturer": "Make Noise",
+      "name": "PoliMATHS"
+    },
+    {
+      "id": "make-noise-qpas",
+      "manufacturer": "Make Noise",
+      "name": "QPAS"
+    },
+    {
+      "id": "make-noise-xoh",
+      "manufacturer": "Make Noise",
+      "name": "XOH"
+    },
+    {
+      "id": "make-noise-multimod",
+      "manufacturer": "Make Noise",
+      "name": "MultiMod"
+    },
+    {
+      "id": "make-noise-qxg",
+      "manufacturer": "Make Noise",
+      "name": "QXG"
+    },
+    {
+      "id": "make-noise-mimeophon",
+      "manufacturer": "Make Noise",
+      "name": "Mimeophon"
+    }
+  ],
+  "cards": [
+    {
+      "id": "make-noise-multiwave-placeholder",
+      "module_id": "make-noise-multiwave",
+      "title": "MultiWAVE — reference pending",
+      "kind": "reference",
+      "status": "placeholder",
+      "steps": [],
+      "notes": [
+        "Placeholder only. Bench-tested reference instructions will be added after verification."
+      ],
+      "source_urls": []
+    },
+    {
+      "id": "make-noise-polimaths-placeholder",
+      "module_id": "make-noise-polimaths",
+      "title": "PoliMATHS — reference pending",
+      "kind": "reference",
+      "status": "placeholder",
+      "steps": [],
+      "notes": [
+        "Placeholder only. Bench-tested reference instructions will be added after verification."
+      ],
+      "source_urls": []
+    },
+    {
+      "id": "make-noise-qpas-placeholder",
+      "module_id": "make-noise-qpas",
+      "title": "QPAS — reference pending",
+      "kind": "reference",
+      "status": "placeholder",
+      "steps": [],
+      "notes": [
+        "Placeholder only. Bench-tested reference instructions will be added after verification."
+      ],
+      "source_urls": []
+    },
+    {
+      "id": "make-noise-xoh-placeholder",
+      "module_id": "make-noise-xoh",
+      "title": "XOH — reference pending",
+      "kind": "reference",
+      "status": "placeholder",
+      "steps": [],
+      "notes": [
+        "Placeholder only. Bench-tested reference instructions will be added after verification."
+      ],
+      "source_urls": []
+    },
+    {
+      "id": "make-noise-multimod-placeholder",
+      "module_id": "make-noise-multimod",
+      "title": "MultiMod — reference pending",
+      "kind": "reference",
+      "status": "placeholder",
+      "steps": [],
+      "notes": [
+        "Placeholder only. Bench-tested reference instructions will be added after verification."
+      ],
+      "source_urls": []
+    },
+    {
+      "id": "make-noise-qxg-placeholder",
+      "module_id": "make-noise-qxg",
+      "title": "QXG — reference pending",
+      "kind": "reference",
+      "status": "placeholder",
+      "steps": [],
+      "notes": [
+        "Placeholder only. Bench-tested reference instructions will be added after verification."
+      ],
+      "source_urls": []
+    },
+    {
+      "id": "make-noise-mimeophon-placeholder",
+      "module_id": "make-noise-mimeophon",
+      "title": "Mimeophon — reference pending",
+      "kind": "reference",
+      "status": "placeholder",
+      "steps": [],
+      "notes": [
+        "Placeholder only. Bench-tested reference instructions will be added after verification."
+      ],
+      "source_urls": []
+    }
+  ]
+}
